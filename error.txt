@@ -1,0 +1,28 @@
+Non-integer rating: M,Hidden Figures,9,Drama,126,2016,Jaraji P Henson,Octavia Spencer,Janelle Monae
+Invalid year value: B,Hamlet,William Shakespeare,4,Tragedy,214,1600,5
+Non-integer rating: B,Fahrenheit 451,Ray Bradbury,Sci-Fi,256,1953,8
+Invalid rating value: M,So I Married an Axe Murderer,Thomas Schlamme,15,Comedy,93,1993,Mike Meyers,Nancy Travis
+Invalid year value: B,Crime and Punishment,Fyodor Dostoevsky,7,Crime Fiction,576,1866,15
+Invalid year value: S,Baba Yetu,Christopher Tin,10,Choir,203,2025,0
+Non-integer length: S,Blinding Lights,the Weeknd,10,9,INVALID,2020,1
+Invalid data (too few fields): Q
+Error in rating provided: M,11
+Error in rating provided: S,-3
+Error in rating provided: A,-5
+Error in rating provided: N,M,Psych 2: Lassie Come Home,Steve Franks,16,Comedy,115,2020,James Roday,Dule Hill,Timothy Omundson
+Error in rating provided: N,S,Respect,Aretha Franklin,ERROR,R&B,281,1967,1
+Error in length provided: N,S,Strawberry Fields Forever,Beatles,9,Pop,ERROR,1967,0
+Error in year provided: N,B,The Brothers Hawthorne,Jennifer Lynn Barnes,9,Mystery,400,ERROR,0
+Error in year provided: N,B,Lessons in Chemistry,Bonnie Garmus,5,Humor,320,2026,0
+Error in rating provided: B,15
+Invalid command: K,Stephen King
+Invalid command: L,Hidden Figures
+Invalid command: L,Lost
+Invalid command: L,Dune
+Invalid command: F,Octavia Spencer
+Invalid command: F,Harrison Ford
+Invalid command: F,Victor Lee
+Invalid command: K,Harrison Ford
+Invalid command: K,Steven Spielberg
+Invalid command: K,Bee Gees
+Invalid command: K,Beatles

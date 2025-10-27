@@ -1,0 +1,538 @@
+Initial:
+
+YOUR MEDIA LIBRARY
+Movies                    20
+Books                     17
+Songs                     31
+TOTAL:                    68
+
+----- Command: M -----
+                                  Movies LIST
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+M  To Kill a Mockingbird          Horton Foote           5  Drama             129  1962
+M  Ferris Bueller's Day Off       John Hughes            7  Comedy            103  1986
+M  Rocky                          Sylvester Stallone     7  Action            119  1976
+M  Jaws                           Steven Spielberg       5  Action            129  1975
+M  Daughters of the Dust          Julie Dash             8  Drama             112  1991
+M  Raiders of the Lost Ark        George Lucas           6  Action            115  1981
+M  Star Wars IV                   George Lucas           6  Action            121  1977
+M  Mr. Holland's Opus             Stephen Herek          8  Drama/Musical     143  1995
+M  Blade Runner 2049              Denis Villeneuve       9  Sci-Fi            163  2017
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993
+M  Dune                           Denise Villeneuve      7  Sci-Fi            155  2021
+M  Fight Club                     David Fincher         10  Drama            7219  1999
+M  Percy Jackson and the Light... Chris Columbus         2  Fantasy           119  2010
+M  The Grand Budapest Hotel       Wes Anderson           9  Adventure         100  2014
+M  Superman                       Richard Donner         8  Sci-Fi            143  1978
+M  Spirited Away                  Hayao Miyazaki         8  Fantasy           125  2002
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013
+M  Maximum Overdrive              Stephen King           5  Horror            167  1986
+
+----- Command: B -----
+                                   Books LIST
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960
+B  Animal Farm                    George Orwell          8  Allegory          112  1945
+B  The Great Gatsby               F.Scott Fitzgerald     7  Modernist novel   205  1925
+B  The Catcher in the Rye         JD Salinger            3  Coming of Age     234  1951
+B  Lord of the Flies              William Golding        6  Adventure         224  1954
+B  Of Mice and Men                John Steinbeck         5  Tragedy           107  1937
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013
+B  The Hunger Games               Suzanne Collins        7  Action            284  2008
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921
+B  Watchmen                       Alan Moore             8  Sci-Fi            416  1987
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010
+
+----- Command: S -----
+                                   Songs LIST
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+S  All Too Well                   Taylor Swift          10  Pop               327  2012
+S  Ball if I want to              Da Baby               10  Rap               192  2021
+S  Call out my name               The Weeknd             8  R&B               228  2021
+S  Yesterday                      Beatles                8  Rock              123  1965
+S  Compass                        The Neighbourhood      8  Indie             167  2018
+S  Easy on me                     Adele                  6  pop               332  2021
+S  Figures                        Jessie Reyez           8  R&B               240  2018
+S  First Love / Late Spring       Mitski                10  Indie             278  2014
+S  Frozen                         Sabrina Lauduio        5  R&B               242  2017
+S  Garden Grove                   Sublime               10  Reggae            262  1998
+S  Hey Jude                       Beatles               10  Rock              431  1968
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014
+S  Holy Ghost                     Borns                  8  Choir             256  2015
+S  kal ho na ho                   singh                  9  Punajbi           241  2009
+S  Let It Be                      Beatles                9  Rock              241  1970
+S  Monks                          Frank Ocean           10  Pop               199  2012
+S  More Than a Woman              Bee Gees               9  Pop               195  1977
+S  nasha ha                       Ali zafar              8  normal one        258  2010
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015
+S  Phali dafa                     Atif aslam             9  urdu              284  2017
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018
+S  Slacker                        Tech N9ne             10  Rap               257  2002
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015
+S  Stayin' Alive                  Bee Gees              10  Pop               419  1979
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969
+S  Sweet Life                     Frank Ocean            8  Pop               262  2012
+S  Thank u - next                 Ariana Grande          8  Pop               207  2019
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021
+S  Tik Tok                        Kesha                  9  Pop               199  2009
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018
+S  Wake Up                        Eden                   9  Alternative       279  2015
+
+----- Command: A,8 -----
+                            ALL MEDIA - Rating >= 8
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+M  Daughters of the Dust          Julie Dash             8  Drama             112  1991
+M  Mr. Holland's Opus             Stephen Herek          8  Drama/Musical     143  1995
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960
+B  Animal Farm                    George Orwell          8  Allegory          112  1945
+M  Blade Runner 2049              Denis Villeneuve       9  Sci-Fi            163  2017
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993
+M  Fight Club                     David Fincher         10  Drama            7219  1999
+M  The Grand Budapest Hotel       Wes Anderson           9  Adventure         100  2014
+M  Superman                       Richard Donner         8  Sci-Fi            143  1978
+M  Spirited Away                  Hayao Miyazaki         8  Fantasy           125  2002
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921
+B  Watchmen                       Alan Moore             8  Sci-Fi            416  1987
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010
+S  All Too Well                   Taylor Swift          10  Pop               327  2012
+S  Ball if I want to              Da Baby               10  Rap               192  2021
+S  Call out my name               The Weeknd             8  R&B               228  2021
+S  Yesterday                      Beatles                8  Rock              123  1965
+S  Compass                        The Neighbourhood      8  Indie             167  2018
+S  Figures                        Jessie Reyez           8  R&B               240  2018
+S  First Love / Late Spring       Mitski                10  Indie             278  2014
+S  Garden Grove                   Sublime               10  Reggae            262  1998
+S  Hey Jude                       Beatles               10  Rock              431  1968
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014
+S  Holy Ghost                     Borns                  8  Choir             256  2015
+S  kal ho na ho                   singh                  9  Punajbi           241  2009
+S  Let It Be                      Beatles                9  Rock              241  1970
+S  Monks                          Frank Ocean           10  Pop               199  2012
+S  More Than a Woman              Bee Gees               9  Pop               195  1977
+S  nasha ha                       Ali zafar              8  normal one        258  2010
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015
+S  Phali dafa                     Atif aslam             9  urdu              284  2017
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018
+S  Slacker                        Tech N9ne             10  Rap               257  2002
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015
+S  Stayin' Alive                  Bee Gees              10  Pop               419  1979
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969
+S  Sweet Life                     Frank Ocean            8  Pop               262  2012
+S  Thank u - next                 Ariana Grande          8  Pop               207  2019
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021
+S  Tik Tok                        Kesha                  9  Pop               199  2009
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018
+S  Wake Up                        Eden                   9  Alternative       279  2015
+
+----- Command: T -----
+Current:
+
+YOUR MEDIA LIBRARY
+Movies                    20
+Books                     17
+Songs                     31
+TOTAL:                    68
+
+
+----- Command: M,11 -----
+Invalid rating provided. (See error file)
+
+----- Command: S,-3 -----
+Invalid rating provided. (See error file)
+
+----- Command: B,8 -----
+                              Books - Rating >= 8
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960
+B  Animal Farm                    George Orwell          8  Allegory          112  1945
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921
+B  Watchmen                       Alan Moore             8  Sci-Fi            416  1987
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010
+
+----- Command: S,9 -----
+                              Songs - Rating >= 9
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+S  All Too Well                   Taylor Swift          10  Pop               327  2012
+S  Ball if I want to              Da Baby               10  Rap               192  2021
+S  First Love / Late Spring       Mitski                10  Indie             278  2014
+S  Garden Grove                   Sublime               10  Reggae            262  1998
+S  Hey Jude                       Beatles               10  Rock              431  1968
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014
+S  kal ho na ho                   singh                  9  Punajbi           241  2009
+S  Let It Be                      Beatles                9  Rock              241  1970
+S  Monks                          Frank Ocean           10  Pop               199  2012
+S  More Than a Woman              Bee Gees               9  Pop               195  1977
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015
+S  Phali dafa                     Atif aslam             9  urdu              284  2017
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018
+S  Slacker                        Tech N9ne             10  Rap               257  2002
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015
+S  Stayin' Alive                  Bee Gees              10  Pop               419  1979
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021
+S  Tik Tok                        Kesha                  9  Pop               199  2009
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018
+S  Wake Up                        Eden                   9  Alternative       279  2015
+
+----- Command: A,-5 -----
+
+----- Command: A,10 -----
+                            ALL MEDIA - Rating >= 10
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+M  Fight Club                     David Fincher         10  Drama            7219  1999
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010
+S  All Too Well                   Taylor Swift          10  Pop               327  2012
+S  Ball if I want to              Da Baby               10  Rap               192  2021
+S  First Love / Late Spring       Mitski                10  Indie             278  2014
+S  Garden Grove                   Sublime               10  Reggae            262  1998
+S  Hey Jude                       Beatles               10  Rock              431  1968
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014
+S  Monks                          Frank Ocean           10  Pop               199  2012
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015
+S  Slacker                        Tech N9ne             10  Rap               257  2002
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015
+S  Stayin' Alive                  Bee Gees              10  Pop               419  1979
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018
+
+----- Command: N,M,Hidden Figures,Theodore Melfi,9,Drama,126,2016,Jaraji P Henson,Octavia Spencer,Janelle Monae -----
+Added new media: Hidden Figures (M)
+
+----- Command: N,M,Psych 2: Lassie Come Home,Steve Franks,16,Comedy,115,2020,James Roday,Dule Hill,Timothy Omundson -----
+Add failed (see error file).
+
+----- Command: N,S,Africa,Toto,7,rock,295,1982,1 -----
+Added new media: Africa (S)
+
+----- Command: N,S,Respect,Aretha Franklin,ERROR,R&B,281,1967,1 -----
+Add failed (see error file).
+
+----- Command: N,S,Strawberry Fields Forever,Beatles,9,Pop,ERROR,1967,0 -----
+Add failed (see error file).
+
+----- Command: N,S,Strawberry Fields Forever,Beatles,9,Pop,185,1967,ERROR -----
+Added new media: Strawberry Fields Forever (S)
+
+----- Command: N,S,Strawberry Fields Forever,Beatles,9,Pop,185,1967,1 -----
+Added new media: Strawberry Fields Forever (S)
+
+----- Command: N,S,Bohemian Rhapsody,Queen,8,rock,355,1975,1 -----
+Added new media: Bohemian Rhapsody (S)
+
+----- Command: N,B,Close Encounters,Steven Spielberg,5,Science Fiction,256,1997,ERROR -----
+Added new media: Close Encounters (B)
+
+----- Command: N,B,Close Encounters,Steven Spielberg,5,Science Fiction,256,1997,5 -----
+Added new media: Close Encounters (B)
+
+----- Command: N,B,The Brothers Hawthorne,Jennifer Lynn Barnes,9,Mystery,400,ERROR,0 -----
+Add failed (see error file).
+
+----- Command: N,B,Lessons in Chemistry,Bonnie Garmus,5,Humor,320,2026,0 -----
+Add failed (see error file).
+
+----- Command: N,B,Lessons in Chemistry,Bonnie Garmus,5,Humor,320,2022,5 -----
+Added new media: Lessons in Chemistry (B)
+
+----- Command: N,S,Yellow Submarine,Beatles,8,Pop,310,1966,1 -----
+Added new media: Yellow Submarine (S)
+
+----- Command: S,9 -----
+                              Songs - Rating >= 9
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+S  All Too Well                   Taylor Swift          10  Pop               327  2012
+S  Ball if I want to              Da Baby               10  Rap               192  2021
+S  First Love / Late Spring       Mitski                10  Indie             278  2014
+S  Garden Grove                   Sublime               10  Reggae            262  1998
+S  Hey Jude                       Beatles               10  Rock              431  1968
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014
+S  kal ho na ho                   singh                  9  Punajbi           241  2009
+S  Let It Be                      Beatles                9  Rock              241  1970
+S  Monks                          Frank Ocean           10  Pop               199  2012
+S  More Than a Woman              Bee Gees               9  Pop               195  1977
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015
+S  Phali dafa                     Atif aslam             9  urdu              284  2017
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018
+S  Slacker                        Tech N9ne             10  Rap               257  2002
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015
+S  Stayin' Alive                  Bee Gees              10  Pop               419  1979
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021
+S  Tik Tok                        Kesha                  9  Pop               199  2009
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018
+S  Wake Up                        Eden                   9  Alternative       279  2015
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967
+
+----- Command: A,Pop -----
+                            ALL MEDIA - Genre = Pop
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+S  All Too Well                   Taylor Swift          10  Pop               327  2012
+S  Easy on me                     Adele                  6  pop               332  2021
+S  Monks                          Frank Ocean           10  Pop               199  2012
+S  More Than a Woman              Bee Gees               9  Pop               195  1977
+S  Stayin' Alive                  Bee Gees              10  Pop               419  1979
+S  Sweet Life                     Frank Ocean            8  Pop               262  2012
+S  Thank u - next                 Ariana Grande          8  Pop               207  2019
+S  Tik Tok                        Kesha                  9  Pop               199  2009
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967
+S  Yellow Submarine               Beatles                8  Pop               310  1966
+
+----- Command: B,7 -----
+                              Books - Rating >= 7
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960
+B  Animal Farm                    George Orwell          8  Allegory          112  1945
+B  The Great Gatsby               F.Scott Fitzgerald     7  Modernist novel   205  1925
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013
+B  The Hunger Games               Suzanne Collins        7  Action            284  2008
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921
+B  Watchmen                       Alan Moore             8  Sci-Fi            416  1987
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010
+
+----- Command: M,8 -----
+                              Movies - Rating >= 8
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+M  Daughters of the Dust          Julie Dash             8  Drama             112  1991
+M  Mr. Holland's Opus             Stephen Herek          8  Drama/Musical     143  1995
+M  Blade Runner 2049              Denis Villeneuve       9  Sci-Fi            163  2017
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993
+M  Fight Club                     David Fincher         10  Drama            7219  1999
+M  The Grand Budapest Hotel       Wes Anderson           9  Adventure         100  2014
+M  Superman                       Richard Donner         8  Sci-Fi            143  1978
+M  Spirited Away                  Hayao Miyazaki         8  Fantasy           125  2002
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013
+M  Hidden Figures                 Theodore Melfi         9  Drama             126  2016
+
+----- Command: B,15 -----
+Invalid rating provided. (See error file)
+
+----- Command: B,Suspense -----
+                            Books - Genre = Suspense
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013
+
+----- Command: K,Stephen King -----
+Invalid command encountered (see error file).
+
+----- Command: M,Action -----
+                            Movies - Genre = Action
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+M  Rocky                          Sylvester Stallone     7  Action            119  1976
+M  Jaws                           Steven Spielberg       5  Action            129  1975
+M  Raiders of the Lost Ark        George Lucas           6  Action            115  1981
+M  Star Wars IV                   George Lucas           6  Action            121  1977
+
+----- Command: S,R&B -----
+                              Songs - Genre = R&B
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+S  Call out my name               The Weeknd             8  R&B               228  2021
+S  Figures                        Jessie Reyez           8  R&B               240  2018
+S  Frozen                         Sabrina Lauduio        5  R&B               242  2017
+
+----- Command: S,Rock -----
+                              Songs - Genre = Rock
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+S  Yesterday                      Beatles                8  Rock              123  1965
+S  Hey Jude                       Beatles               10  Rock              431  1968
+S  Let It Be                      Beatles                9  Rock              241  1970
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018
+S  Africa                         Toto                   7  rock              295  1982
+S  Bohemian Rhapsody              Queen                  8  rock              355  1975
+
+----- Command: S,none -----
+                              Songs - Genre = none
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+No Songs found with genre = none.
+
+----- Command: L,Hidden Figures -----
+Invalid command encountered (see error file).
+
+----- Command: L,Lost -----
+Invalid command encountered (see error file).
+
+----- Command: L,Dune -----
+Invalid command encountered (see error file).
+
+----- Command: F,Octavia Spencer -----
+Invalid command encountered (see error file).
+
+----- Command: F,Harrison Ford -----
+Invalid command encountered (see error file).
+
+----- Command: F,Victor Lee -----
+Invalid command encountered (see error file).
+
+----- Command: K,Harrison Ford -----
+Invalid command encountered (see error file).
+
+----- Command: K,Steven Spielberg -----
+Invalid command encountered (see error file).
+
+----- Command: K,Bee Gees -----
+Invalid command encountered (see error file).
+
+----- Command: K,Beatles -----
+Invalid command encountered (see error file).
+
+----- Command: A -----
+                                   ALL MEDIA
+T   Title                          KeyName              R    Genre             Len   Year
+--------------------------------------------------------------------------------
+M  To Kill a Mockingbird          Horton Foote           5  Drama             129  1962
+M  Ferris Bueller's Day Off       John Hughes            7  Comedy            103  1986
+M  Rocky                          Sylvester Stallone     7  Action            119  1976
+M  Jaws                           Steven Spielberg       5  Action            129  1975
+M  Daughters of the Dust          Julie Dash             8  Drama             112  1991
+M  Raiders of the Lost Ark        George Lucas           6  Action            115  1981
+M  Star Wars IV                   George Lucas           6  Action            121  1977
+M  Mr. Holland's Opus             Stephen Herek          8  Drama/Musical     143  1995
+B  To Kill a Mockingbird          Harper Lee             8  Southern Got...   281  1960
+B  Animal Farm                    George Orwell          8  Allegory          112  1945
+B  The Great Gatsby               F.Scott Fitzgerald     7  Modernist novel   205  1925
+B  The Catcher in the Rye         JD Salinger            3  Coming of Age     234  1951
+B  Lord of the Flies              William Golding        6  Adventure         224  1954
+B  Of Mice and Men                John Steinbeck         5  Tragedy           107  1937
+M  Blade Runner 2049              Denis Villeneuve       9  Sci-Fi            163  2017
+M  Jurassic Park                  Steven Spielberg       8  Sci-Fi            127  1993
+M  Dune                           Denise Villeneuve      7  Sci-Fi            155  2021
+M  Fight Club                     David Fincher         10  Drama            7219  1999
+M  Percy Jackson and the Light... Chris Columbus         2  Fantasy           119  2010
+M  The Grand Budapest Hotel       Wes Anderson           9  Adventure         100  2014
+M  Superman                       Richard Donner         8  Sci-Fi            143  1978
+M  Spirited Away                  Hayao Miyazaki         8  Fantasy           125  2002
+M  Gone Girl                      David Fincher         10  Thriller/Mys...   149  2014
+M  Moonlight                      Barry Jenkins         10  Drama             119  2016
+M  The Wolf of Wallstreet         Martin Scorsese       10  Comedy            180  2013
+M  Maximum Overdrive              Stephen King           5  Horror            167  1986
+B  House of Leaves                Mark Z. Danielewski    9  Horror            709  2000
+B  I Can Teach You to Be Rich     Ramit Sethi            8  Self Help         272  2009
+B  Neuromancer                    William Gibson        10  Cyberpunk         271  1984
+B  Percy Jackson and the Last ... Rick Riordan           9  Fantasy           381  2009
+B  Six of Crows                   Leigh Bardugo         10  Fantasy           462  2015
+B  The Alchemist                  Paulo Coelho           9  Adventure         163  1993
+B  The Goldfinch                  Donna Tartt           10  Suspense          784  2013
+B  The Hunger Games               Suzanne Collins        7  Action            284  2008
+B  The Music of Erich Zann        H.P. Lovecraft        10  Horror             20  1921
+B  Watchmen                       Alan Moore             8  Sci-Fi            416  1987
+B  Way of kings                   Brandon Sanderson     10  Fantasy          1200  2010
+S  All Too Well                   Taylor Swift          10  Pop               327  2012
+S  Ball if I want to              Da Baby               10  Rap               192  2021
+S  Call out my name               The Weeknd             8  R&B               228  2021
+S  Yesterday                      Beatles                8  Rock              123  1965
+S  Compass                        The Neighbourhood      8  Indie             167  2018
+S  Easy on me                     Adele                  6  pop               332  2021
+S  Figures                        Jessie Reyez           8  R&B               240  2018
+S  First Love / Late Spring       Mitski                10  Indie             278  2014
+S  Frozen                         Sabrina Lauduio        5  R&B               242  2017
+S  Garden Grove                   Sublime               10  Reggae            262  1998
+S  Hey Jude                       Beatles               10  Rock              431  1968
+S  Har dil ki ava                 Atif aslam            10  Slow music        188  2014
+S  Holy Ghost                     Borns                  8  Choir             256  2015
+S  kal ho na ho                   singh                  9  Punajbi           241  2009
+S  Let It Be                      Beatles                9  Rock              241  1970
+S  Monks                          Frank Ocean           10  Pop               199  2012
+S  More Than a Woman              Bee Gees               9  Pop               195  1977
+S  nasha ha                       Ali zafar              8  normal one        258  2010
+S  Out Tha Mud                    Kevin Gates           10  Rap               187  2015
+S  Phali dafa                     Atif aslam             9  urdu              284  2017
+S  Sea Dragon                     Covet                  9  Math Rock         333  2018
+S  Slacker                        Tech N9ne             10  Rap               257  2002
+S  Something                      Snarky Puppy ft.L...  10  R&B - Jazz        464  2015
+S  Stayin' Alive                  Bee Gees              10  Pop               419  1979
+S  Sweet Caroline                 Neil Diamond          10  Rock              203  1969
+S  Sweet Life                     Frank Ocean            8  Pop               262  2012
+S  Thank u - next                 Ariana Grande          8  Pop               207  2019
+S  The Mountain Top               Lena Raine            10  Video Game S...   259  2021
+S  Tik Tok                        Kesha                  9  Pop               199  2009
+S  Tranquility Base Hotel & Ca... Arctic Monkeys        10  Rock              211  2018
+S  Wake Up                        Eden                   9  Alternative       279  2015
+M  Hidden Figures                 Theodore Melfi         9  Drama             126  2016
+S  Africa                         Toto                   7  rock              295  1982
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967
+S  Strawberry Fields Forever      Beatles                9  Pop               185  1967
+S  Bohemian Rhapsody              Queen                  8  rock              355  1975
+B  Close Encounters               Steven Spielberg       5  Science Fiction   256  1997
+B  Close Encounters               Steven Spielberg       5  Science Fiction   256  1997
+B  Lessons in Chemistry           Bonnie Garmus          5  Humor             320  2022
+S  Yellow Submarine               Beatles                8  Pop               310  1966
+
+----- Command: T -----
+Current:
+
+YOUR MEDIA LIBRARY
+Movies                    21
+Books                     20
+Songs                     36
+TOTAL:                    77
+
+
+----- Command: Q -----
+End of commands (Q).
+Final:
+
+YOUR MEDIA LIBRARY
+Movies                    21
+Books                     20
+Songs                     36
+TOTAL:                    77
+
